@@ -1,0 +1,26 @@
+openapi: 3.0.3
+info:
+  title: Amrutam Telemedicine API
+  version: 0.1.0
+paths:
+  /api/auth/register:
+    post:
+      summary: Register user
+      requestBody:
+        required: true
+      responses:
+        '201':
+          description: created
+  /api/consultations:
+    post:
+      summary: Create consultation (idempotent)
+      parameters:
+        - in: header
+          name: Idempotency-Key
+          schema:
+            type: string
+      requestBody:
+        required: true
+      responses:
+        '201':
+          description: created

@@ -1,0 +1,8 @@
+Sequence: Patient -> API: search -> API -> DB: fetch availability
+Patient -> API: POST /consultations (Idempotency-Key)
+API -> DB: BEGIN
+API -> DB: SELECT FOR UPDATE availability_slots
+API -> DB: INSERT consultations
+API -> DB: COMMIT
+API -> Worker: publish notification job (BullMQ)
+Worker -> NotificationService: send SMS/Email

@@ -1,0 +1,7 @@
+# Prometheus config stub for assignment
+global:
+  scrape_interval: 15s
+scrape_configs:
+  - job_name: 'node'
+    static_configs:
+      - targets: ['app:9464']
