@@ -1,7 +1,7 @@
 # Amrutam Backend — Scaffold
 
 This repository is an implementation scaffold for the **Senior Backend Engineer - Amrutam** assignment.
-The original assignment PDF (uploaded by you) is included at:
+The original assignment PDF  is included at:
 
 `/mnt/data/Senior Backend Engineer - Amrutam ( Assignment).pdf`
 
